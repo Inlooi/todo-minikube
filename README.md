@@ -45,3 +45,10 @@ kubectl get pods с новым Pod'ом в состоянии 0/1 и строк�
 Три Pod'а в состоянии Running 1/1 и три адреса в EndpointSlice.
 <br><br>
 <img width="948" height="152" alt="17" src="https://github.com/user-attachments/assets/fa141f13-1eb7-4e22-bdce-e9461b5c37e9" />
+
+# Step 6: Rolling update и откат
+Вывод kubectl rollout history, Pod в состоянии ImagePullBackOff рядом с тремя работающими и результат rollout undo.
+<br><br>
+<img width="959" height="188" alt="18" src="https://github.com/user-attachments/assets/70a86530-616b-4c1a-88ba-532b7857fae7" />
+<br><br>
+<img width="956" height="218" alt="19" src="https://github.com/user-attachments/assets/5cdc0d26-63e1-4be4-bffd-bbe793f3a2bc" />
