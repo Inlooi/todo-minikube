@@ -6,7 +6,7 @@
 <img width="765" height="221" alt="9" src="https://github.com/user-attachments/assets/5faedf0d-69f2-4054-a8a9-58d01279d260" />
 
 
-# Step 1. ConfigMap
+# Step 1: ConfigMap
 Создайте файл k8s/configmap.yaml с обычными настройками приложения [1]:
 ```bash
 apiVersion: v1
@@ -19,3 +19,11 @@ data:
   DB_NAME: "todo"
   LOG_LEVEL: "info"
 ```
+
+# Step 2: Secret
+Вывод kubectl describe configmap todo-config и раскодированный пароль (пароль замазан).
+<br><br>
+<img width="790" height="410" alt="11" src="https://github.com/user-attachments/assets/9d7cd26e-b537-4332-bfed-65c82f60d8cb" />
+<br><br>
+<img width="957" height="66" alt="12" src="https://github.com/user-attachments/assets/ede4f6f7-d21d-4bd0-aa34-e467de666e18" />
+
