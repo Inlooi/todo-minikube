@@ -52,3 +52,8 @@ kubectl get pods с новым Pod'ом в состоянии 0/1 и строк�
 <img width="959" height="188" alt="18" src="https://github.com/user-attachments/assets/70a86530-616b-4c1a-88ba-532b7857fae7" />
 <br><br>
 <img width="956" height="218" alt="19" src="https://github.com/user-attachments/assets/5cdc0d26-63e1-4be4-bffd-bbe793f3a2bc" />
+
+# Бонус. Автомасштабирование (HPA)
+Вывод kubectl get hpa --watch, где видно рост числа реплик (бонус).
+<br><br>
+<img width="855" height="81" alt="20" src="https://github.com/user-attachments/assets/fb247f30-ee42-44d8-9f9f-da5336990dd4" />
