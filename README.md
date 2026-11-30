@@ -1,4 +1,6 @@
 # Step 0: Подготовка
 Вывод kubectl get deployment,service todo-backend, kubectl get pods и ответ curl с кодом 200.
-[Checking for work](screens/10.png)
-[Checking for work](screens/9.png)
+<img width="752" height="160" alt="10" src="https://github.com/user-attachments/assets/7d31eaad-1387-4e60-ab02-6d500627000a" />
+<img width="765" height="221" alt="9" src="https://github.com/user-attachments/assets/5faedf0d-69f2-4054-a8a9-58d01279d260" />
+
+
