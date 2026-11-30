@@ -1,3 +1,8 @@
+# Цель работы
+Продолжить работу с ToDo-backend в minikube: вынести настройки в ConfigMap и Secret, добавить проверки работоспособности, увеличить число реплик и обновить приложение без простоя с последующим откатом.
+
+
+
 # Step 0: Подготовка
 Вывод kubectl get deployment,service todo-backend, kubectl get pods и ответ curl с кодом 200.
 <br><br>
