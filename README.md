@@ -4,3 +4,16 @@
 <img width="765" height="221" alt="9" src="https://github.com/user-attachments/assets/5faedf0d-69f2-4054-a8a9-58d01279d260" />
 
 
+# Step 1. ConfigMap
+Создайте файл k8s/configmap.yaml с обычными настройками приложения [1]:
+```bash
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: todo-config
+data:
+  DB_HOST: "postgres"
+  DB_PORT: "5432"
+  DB_NAME: "todo"
+  LOG_LEVEL: "info"
+```
