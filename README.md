@@ -27,3 +27,9 @@ data:
 <br><br>
 <img width="957" height="66" alt="12" src="https://github.com/user-attachments/assets/ede4f6f7-d21d-4bd0-aa34-e467de666e18" />
 
+# Step 3: Подключить ConfigMap и Secret к Deployment
+Вывод env до и после rollout restart: видно, что LOG_LEVEL изменился только после перезапуска.
+<br><br>
+<img width="875" height="99" alt="14" src="https://github.com/user-attachments/assets/0d7cd341-7466-4561-b036-c3fa6665fcc4" />
+<br><br>
+<img width="939" height="125" alt="13" src="https://github.com/user-attachments/assets/956fdcb6-305c-41d7-aaec-772020f535f6" />
