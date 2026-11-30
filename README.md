@@ -33,3 +33,10 @@ data:
 <img width="875" height="99" alt="14" src="https://github.com/user-attachments/assets/0d7cd341-7466-4561-b036-c3fa6665fcc4" />
 <br><br>
 <img width="939" height="125" alt="13" src="https://github.com/user-attachments/assets/956fdcb6-305c-41d7-aaec-772020f535f6" />
+
+# Step 4: Liveness и readiness probes
+kubectl get pods с новым Pod'ом в состоянии 0/1 и строка Readiness probe failed из kubectl describe pod.
+<br><br>
+<img width="942" height="107" alt="15" src="https://github.com/user-attachments/assets/5d45df11-e175-402d-aff3-a1f9c6efe139" />
+<br><br>
+<img width="945" height="136" alt="16" src="https://github.com/user-attachments/assets/2cac31c1-f723-4927-8d7b-787471fe8cd5" />
