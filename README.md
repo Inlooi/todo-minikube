@@ -40,3 +40,8 @@ kubectl get pods с новым Pod'ом в состоянии 0/1 и строк�
 <img width="942" height="107" alt="15" src="https://github.com/user-attachments/assets/5d45df11-e175-402d-aff3-a1f9c6efe139" />
 <br><br>
 <img width="945" height="136" alt="16" src="https://github.com/user-attachments/assets/2cac31c1-f723-4927-8d7b-787471fe8cd5" />
+
+Step 5: Масштабирование
+Три Pod'а в состоянии Running 1/1 и три адреса в EndpointSlice.
+<br><br>
+<img width="948" height="152" alt="17" src="https://github.com/user-attachments/assets/fa141f13-1eb7-4e22-bdce-e9461b5c37e9" />
